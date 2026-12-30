@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "playerradar",
+	"version": "${version}",
+	"name": "Player Radar",
+	"description": "Real-time nearby player coordinates HUD and clickable chat alerts.",
+	"authors": [
+		"DeKanDeR"
+	],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.playerradar.PlayerRadarClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"fabric-api": "*",
+		"minecraft": "1.21.11",
+		"java": ">=21"
+	}
+}
